@@ -1,0 +1,892 @@
+PassengerId,Survived,Pclass,Name,Sex,Age,SibSp,Parch,Ticket,Fare,Cabin,Embarked
+1,1,3,"Wilson, Mrs. Helen",female,29.6,0,1,A/5 735646,1.8513,,S
+2,0,2,"Wright, Mr. D. Frederick",male,24.6,2,1,260215,6.9928,,S
+3,1,3,"Davis, Mr. Ernest",male,50.7,0,0,944550,3.0,,S
+4,1,3,"White, Mrs. L. Clara",female,35.1,1,0,W./C. 392362,5.9337,,S
+5,1,1,"Young, Mrs. C. Anna",female,9.6,4,2,A/5 708629,6.7858,,C
+6,0,3,"Thomas, Mr. James",male,39.4,1,1,STON/O2. 903842,1.0642,,S
+7,0,3,"Smith, Mr. Alfred",male,19.2,0,0,746373,7.8169,,S
+8,0,3,"Wilson, Mr. Robert",male,21.9,1,0,494069,4.5107,,S
+9,1,1,"Thomas, Mr. S. Edward",male,34.4,0,1,CA. 217229,112.0563,A121,C
+10,0,3,"Miller, Mr. Henry",male,23.1,0,0,S.C./PARIS 188410,34.26,,S
+11,1,2,"Martin, Mr. James",male,42.5,1,1,A/5 361432,3.741,,C
+12,0,3,"Hernandez, Mr. Ernest",male,19.2,1,0,A/5 612145,8.6745,,S
+13,0,3,"Hernandez, Mr. Ernest",male,21.3,0,1,A/5 879344,2.5389,,S
+14,1,3,"King, Miss. L. Alice",female,18.8,0,0,PC 668007,9.6238,,C
+15,1,2,"Johnson, Mrs. Emma",female,20.1,1,0,827004,2.4198,,S
+16,0,1,"Wilson, Mr. K. Edward",male,45.4,1,4,582857,2.0549,B145,S
+17,0,3,"Martin, Mr. A. Walter",male,38.8,0,1,PC 868728,3.8486,,Q
+18,1,1,"Taylor, Mr. Thomas",male,53.9,1,1,548286,10.4155,D79,S
+19,1,3,"Miller, Mr. Alfred",male,30.2,0,2,STON/O2. 756867,1.1522,,S
+20,1,3,"Thompson, Mrs. Emma",female,13.6,0,0,A/5 457555,3.0,,S
+21,1,3,"Johnson, Mrs. W. Florence",female,29.0,0,0,PC 456153,3.0,,S
+22,1,2,"Martinez, Miss. H. Alice",female,11.5,3,0,STON/O2. 653218,5.4823,,C
+23,0,3,"Jones, Mrs. J. Mary",female,17.1,0,0,667372,10.8985,,S
+24,0,3,"Allen, Miss. Mabel",female,19.2,0,0,PC 111280,6.2756,,Q
+25,1,3,"Taylor, Miss. S. Elizabeth",female,13.2,0,2,384500,2.852,,S
+26,1,1,"Hall, Mr. Ernest",male,15.3,1,0,115490,2.0276,B111,Q
+27,0,3,"Harris, Mr. William",male,28.0,0,0,967919,16.7958,,C
+28,0,1,"Taylor, Mr. T. Harold",male,32.95,0,0,991794,67.9352,A107,Q
+29,1,1,"Miller, Mr. Alfred",male,41.8,5,0,644456,15.1495,,S
+30,0,3,"Garcia, Mr. P. Alfred",male,17.2,0,0,LINE 920812,3.0,,S
+31,0,3,"Harris, Miss. Beatrice",female,67.3,0,0,508061,10.4362,,S
+32,1,3,"Brown, Mr. B. Frederick",male,23.7,0,0,880571,10.6403,,S
+33,1,2,"Brown, Mr. Albert",male,31.0,1,0,CA. 562012,3.9354,,S
+34,1,2,"Jones, Mr. Frank",male,11.9,0,2,13995,22.9904,,C
+35,0,3,"Taylor, Mr. J. Walter",male,30.2,0,0,935400,3.9516,,S
+36,1,1,"Harris, Col. Henry",male,45.7,0,0,704303,175.9672,B128,C
+37,1,1,"Garcia, Mrs. E. Beatrice",female,32.2,1,0,454017,67.149,,S
+38,1,3,"Rodriguez, Mr. J. Harold",male,11.1,1,0,697031,11.6104,,Q
+39,1,1,"Anderson, Mrs. Ethel",female,30.9,0,0,W./C. 168568,46.2216,A106,S
+40,0,3,"Thomas, Mr. Arthur",male,14.3,0,3,361835,0.75,,S
+41,1,2,"Lewis, Mr. Alfred",male,50.5,1,0,533062,1.7878,,C
+42,0,3,"Young, Mr. Albert",male,41.3,0,0,339566,13.5183,,C
+43,1,3,"Allen, Miss. Edith",female,26.25,0,0,A/5 865357,7.4242,,C
+44,1,2,"Jones, Mrs. Clara",female,28.55,0,1,633298,5.9312,,Q
+45,0,3,"Walker, Mr. C. Arthur",male,16.2,0,0,987507,5.3724,,S
+46,0,3,"King, Miss. Grace",female,26.25,0,0,781917,3.0,,C
+47,1,2,"White, Mr. Harold",male,47.0,0,1,PC 654542,4.196,,S
+48,1,2,"Taylor, Mrs. A. Mabel",female,43.5,0,0,893027,50.8372,,S
+49,0,3,"Jones, Mr. George",male,7.7,0,0,PC 866336,9.719,,S
+50,1,1,"Williams, Col. George",male,32.95,1,0,A/5 948022,9.5197,,S
+51,1,1,"Garcia, Miss. Margaret",female,42.2,0,0,LINE 28844,139.9153,A62,S
+52,0,1,"Lee, Mr. Walter",male,6.8,0,3,A/5 310735,22.0777,,C
+53,1,3,"Thompson, Mr. Henry",male,29.9,1,0,25383,15.2638,,S
+54,0,3,"King, Mr. Albert",male,33.8,0,0,LINE 4715,3.2466,,Q
+55,1,3,"Brown, Mr. C. Albert",male,25.8,1,0,265172,1.5,,S
+56,1,3,"Thomas, Mrs. Lillian",female,2.1,0,0,PC 973127,21.942,,S
+57,1,3,"Hernandez, Mrs. N. Emma",female,23.4,1,1,S.C./PARIS 197517,1.7263,,S
+58,1,3,"Young, Miss. C. Helen",female,23.4,0,0,A/5 967234,4.1242,,S
+59,1,1,"Martin, Rev. Harold",male,27.9,0,1,LINE 580780,46.8133,C93,S
+60,1,1,"Wilson, Mr. Edward",male,22.1,0,0,A/5 767561,35.2161,D128,S
+61,0,3,"Martin, Mr. F. Henry",male,23.8,0,0,PC 268006,3.0,,S
+62,0,3,"Lee, Mr. Frederick",male,29.4,0,0,195076,12.6145,,S
+63,1,3,"Allen, Mr. John",male,36.2,1,1,800138,2.7411,,C
+64,1,3,"Anderson, Mrs. Ethel",female,26.25,1,0,435535,1.5,,S
+65,0,3,"Johnson, Mrs. Edith",female,22.3,0,0,A/5 450265,12.1512,,C
+66,0,3,"Smith, Miss. Gertrude",female,29.3,1,0,PC 658285,1.5,,C
+67,1,3,"Wilson, Mr. Joseph",male,3.1,1,0,W./C. 895758,1.5,,S
+68,1,2,"Garcia, Mr. Walter",male,36.7,1,0,W./C. 966351,9.8238,,S
+69,1,1,"King, Mr. Charles",male,30.0,1,0,PC 658329,9.7848,A44,S
+70,0,2,"Williams, Mr. A. Henry",male,30.6,0,1,S.C./PARIS 206558,8.6172,,S
+71,0,1,"Martinez, Mr. James",male,43.5,0,0,601728,192.51575000000003,,S
+72,1,2,"Rodriguez, Mr. James",male,2.7,0,0,152275,60.1226,,Q
+73,0,3,"Rodriguez, Mr. Robert",male,2.4,2,0,A/5 498574,1.0,,S
+74,1,1,"Robinson, Mrs. Florence",female,31.8,0,0,681790,28.5019,D114,S
+75,1,1,"Johnson, Mr. Arthur",male,32.95,0,0,CA. 490880,94.7709,B69,S
+76,1,2,"Lee, Miss. Rose",female,28.55,0,0,175844,3.0,,S
+77,1,2,"Taylor, Mr. Arthur",male,23.5,2,0,956193,5.7866,,S
+78,0,3,"Rodriguez, Mr. A. Henry",male,39.3,0,0,CA. 333113,3.0784,,S
+79,1,3,"Williams, Mr. A. Thomas",male,43.1,0,1,77203,4.9577,,Q
+80,0,3,"Lee, Mr. William",male,30.2,1,0,197321,5.6856,,S
+81,0,3,"Rodriguez, Mr. Alfred",male,26.3,5,0,CA. 623228,1.8111,,S
+82,1,2,"Garcia, Mr. Walter",male,0.5,0,2,PC 983737,1.0,,S
+83,1,3,"Jackson, Mrs. Emma",female,26.25,1,2,A/5 107071,0.75,,S
+84,0,1,"Lewis, Mr. Charles",male,47.1,1,0,908157,81.8328,,C
+85,0,1,"Williams, Mr. Ernest",male,39.0,0,0,800093,12.0136,,Q
+86,0,1,"Martin, Mr. Thomas",male,17.7,1,0,510459,25.4899,,C
+87,0,3,"Young, Mr. P. John",male,39.4,0,0,419138,18.217,,S
+88,0,3,"Smith, Mr. Ernest",male,30.2,0,0,456843,3.0,,S
+89,1,1,"Miller, Mr. G. Frederick",male,51.8,0,0,475251,17.1503,B49,C
+90,1,3,"Martin, Miss. Clara",female,26.25,0,0,380771,10.804,,S
+91,1,1,"Harris, Miss. Alice",female,24.8,0,0,W./C. 23241,10.6096,,S
+92,1,3,"Lewis, Miss. Mabel",female,38.5,0,0,701571,8.0518,,S
+93,0,2,"Walker, Mr. Walter",male,30.95,0,0,299594,35.778,,S
+94,1,2,"Davis, Mr. Charles",male,14.4,0,0,97417,17.7243,,C
+95,1,2,"Martin, Mrs. Mary",female,33.8,0,1,759484,19.6237,,S
+96,0,3,"Robinson, Mr. Charles",male,30.2,0,1,W./C. 157955,1.8088,,Q
+97,0,2,"Taylor, Mr. Ernest",male,31.2,1,0,CA. 299038,12.7207,,S
+98,0,1,"Miller, Mr. William",male,32.95,1,0,PC 783362,75.4583,,S
+99,1,1,"Rodriguez, Mrs. Rose",female,24.4,0,0,STON/O2. 270325,25.6666,,S
+100,0,3,"Martinez, Mr. L. Robert",male,50.7,2,0,W./C. 738741,6.2683,,S
+101,0,3,"Martinez, Miss. H. Anna",female,15.4,0,0,STON/O2. 785051,3.0,,S
+102,1,3,"Wright, Mrs. K. Gertrude",female,26.25,1,0,CA. 736722,4.2725,,S
+103,1,2,"Young, Mr. R. James",male,30.2,0,0,A/5 340117,3.3737,,S
+104,1,3,"Davis, Miss. Ethel",female,26.25,1,0,213815,6.0975,,C
+105,1,3,"Thompson, Mr. Frank",male,9.0,4,0,404028,1.5527,,S
+106,0,3,"Walker, Mr. R. James",male,11.7,1,0,92593,5.5997,,S
+107,0,2,"Lewis, Mr. B. James",male,1.5,0,0,56212,33.7739,,S
+108,1,2,"Thompson, Miss. M. Edith",female,28.5,0,2,LINE 300905,4.5907,,C
+109,0,1,"Walker, Mr. Walter",male,14.3,0,0,837767,20.9613,B55,S
+110,1,3,"Hall, Mr. Walter",male,24.6,0,0,241651,19.3479,,S
+111,0,3,"Johnson, Mr. Harold",male,30.2,1,0,10682,13.8001,,S
+112,1,1,"Allen, Mr. Alfred",male,21.0,5,0,PC 674202,26.1871,,S
+113,0,2,"Rodriguez, Mr. Walter",male,30.95,0,0,877776,3.0,,S
+114,0,3,"Thomas, Mr. M. Thomas",male,25.8,0,0,511811,15.717,,S
+115,0,1,"Johnson, Mr. Frederick",male,39.4,0,0,PC 369061,82.2083,C58,Q
+116,1,3,"Hernandez, Miss. Emma",female,34.7,0,0,S.C./PARIS 935871,5.5396,,S
+117,0,3,"Clark, Mr. F. Robert",male,20.3,0,0,996475,3.0,,S
+118,0,3,"King, Mrs. Margaret",female,25.6,0,0,CA. 742901,11.9182,,S
+119,1,2,"Lewis, Mr. Charles",male,44.6,1,0,W./C. 174134,10.808,,S
+120,1,3,"Allen, Miss. H. Emma",female,33.5,0,0,260338,3.0,,S
+121,0,3,"White, Mr. William",male,10.4,0,1,705872,2.429,,S
+122,0,3,"Lewis, Mr. Joseph",male,39.2,0,0,PC 25285,3.0,,S
+123,1,1,"Jones, Mrs. Alice",female,12.8,1,0,606453,106.3542,B28,S
+124,0,2,"Davis, Mr. Alfred",male,49.8,1,0,W./C. 248868,6.559,,S
+125,1,1,"Lewis, Mr. Charles",male,32.95,0,0,344057,75.0401,C70,Q
+126,1,3,"Thompson, Miss. N. Beatrice",female,32.1,0,0,CA. 994662,8.4501,,S
+127,1,2,"Thomas, Mrs. Agnes",female,30.2,0,0,W./C. 528606,31.0664,,S
+128,1,1,"Davis, Mr. Edward",male,27.1,0,0,773558,84.2085,A108,Q
+129,0,1,"Garcia, Mr. Ernest",male,39.5,0,0,643297,23.833,,C
+130,1,3,"Lee, Miss. Gertrude",female,22.8,0,0,915162,6.2508,,S
+131,1,1,"Jackson, Mrs. Emma",female,31.3,2,1,103898,7.4237,B146,C
+132,1,3,"Wright, Miss. D. Helen",female,26.25,0,0,610300,5.8338,,S
+133,0,3,"Hall, Mr. George",male,22.1,0,4,185418,2.1886,,S
+134,1,2,"Wilson, Mrs. Margaret",female,28.55,0,0,466774,13.1515,,C
+135,0,3,"Walker, Mr. Harold",male,13.3,2,1,PC 469727,2.3002,,C
+136,0,1,"Hernandez, Lady. Margaret",female,13.1,4,1,76001,2.4558,C38,S
+137,0,3,"Thomas, Mr. Joseph",male,4.4,1,0,324195,3.4376,,S
+138,1,3,"Walker, Mrs. Anna",female,38.2,0,1,607117,5.7582,,S
+139,1,3,"Wright, Mr. William",male,55.3,0,2,926808,3.4082,,S
+140,1,1,"Wright, Mr. R. Ernest",male,50.0,1,0,804084,20.5556,C132,Q
+141,1,3,"Brown, Miss. Rose",female,5.2,1,0,STON/O2. 918330,1.5,,S
+142,1,3,"Clark, Mr. B. Alfred",male,40.1,0,0,273789,29.1569,,S
+143,1,3,"Clark, Mrs. Anna",female,47.9,0,1,96990,4.6426,,S
+144,1,3,"Davis, Mr. Thomas",male,30.2,0,0,881050,6.7932,,S
+145,1,3,"Williams, Mr. T. Frederick",male,30.2,1,1,271623,1.0,,S
+146,1,2,"Thomas, Mr. Charles",male,1.9,1,1,537102,8.8332,,Q
+147,0,2,"Jones, Mr. Frank",male,33.7,0,3,CA. 121831,4.3068,,S
+148,0,3,"Wilson, Mr. Edward",male,30.2,0,0,A/5 990454,3.0,,S
+149,0,2,"Thomas, Mr. Albert",male,32.8,0,0,129344,3.0,,S
+150,1,1,"Rodriguez, Mr. F. George",male,8.1,0,0,LINE 343692,58.7126,,S
+151,0,3,"King, Miss. Clara",female,35.6,0,2,216808,1.0,,S
+152,0,3,"Jackson, Mrs. Lillian",female,42.3,1,2,LINE 178818,1.2713,,S
+153,1,1,"Smith, Miss. P. Mabel",female,25.2,0,0,LINE 827214,92.6074,,S
+154,0,3,"Jones, Mr. James",male,14.1,0,0,436288,11.3272,,S
+155,1,1,"Martin, Dr. William",male,0.5,0,0,STON/O2. 589831,6.3668,,C
+156,1,3,"Walker, Mr. George",male,26.3,0,3,829094,1.0184,,S
+157,1,2,"Hernandez, Mrs. P. Rose",female,19.9,0,0,867043,43.6482,,S
+158,1,3,"Williams, Miss. Alice",female,26.25,0,0,302092,3.0,,S
+159,1,3,"Jones, Mr. G. Frank",male,30.2,0,1,143728,2.2494,,S
+160,1,3,"Martinez, Mrs. Alice",female,26.25,1,0,778841,2.6138,,Q
+161,1,1,"Thomas, Mr. Robert",male,32.95,0,0,34084,3.0,,S
+162,1,3,"Allen, Mr. Arthur",male,22.2,0,0,835107,12.7394,,S
+163,1,1,"Thompson, Mr. L. George",male,32.95,0,1,46204,2.5642,A27,S
+164,1,1,"Davis, Mr. Frank",male,38.4,1,0,948304,12.3573,,Q
+165,1,3,"Thompson, Mrs. H. Grace",female,26.2,0,0,W./C. 415534,3.0,,S
+166,1,2,"Wright, Mrs. Gertrude",female,36.7,1,0,63014,8.403,,S
+167,0,3,"Walker, Mr. James",male,13.7,2,0,PC 154051,1.4187,,S
+168,0,3,"Taylor, Mr. George",male,30.5,0,1,A/5 370667,5.9931,,S
+169,1,2,"Lewis, Mrs. Beatrice",female,30.1,0,0,815388,29.3048,,C
+170,1,3,"Lewis, Mrs. Florence",female,21.4,1,0,569464,1.5,,S
+171,1,2,"Harris, Mr. Joseph",male,36.1,0,0,CA. 968648,4.0955,,S
+172,0,3,"Harris, Mr. William",male,19.1,0,0,584205,9.1283,,S
+173,1,2,"Martin, Mr. A. Joseph",male,30.95,0,0,143298,31.5353,,C
+174,1,3,"Jackson, Mr. Charles",male,37.7,0,0,A/5 500274,30.4878,,S
+175,1,1,"Wilson, Mrs. Mabel",female,0.5,0,0,287017,18.8143,B94,S
+176,0,1,"King, Mr. Robert",male,32.95,0,0,677912,144.031,,Q
+177,1,2,"Smith, Mrs. Gertrude",female,0.5,0,0,121758,3.0,,S
+178,0,3,"Brown, Mr. Frederick",male,30.2,0,0,737810,5.1053,,C
+179,1,3,"King, Mr. George",male,44.4,0,2,676356,5.3752,,C
+180,1,3,"Taylor, Mrs. Helen",female,23.6,2,0,STON/O2. 651203,1.0,,S
+181,0,3,"Rodriguez, Mr. George",male,9.5,0,3,938153,0.75,,S
+182,1,3,"Miller, Mr. George",male,14.7,0,0,127462,3.0,,S
+183,1,3,"Miller, Mrs. Florence",female,42.4,0,0,A/5 53857,9.1784,,S
+184,1,2,"Wright, Miss. Ethel",female,1.1,0,0,PC 454326,16.5455,,S
+185,0,3,"White, Mr. Alfred",male,45.8,0,0,STON/O2. 165287,36.7747,,Q
+186,0,3,"Wright, Mr. Robert",male,29.2,0,1,949593,3.2766,,S
+187,1,2,"Walker, Mr. George",male,13.3,0,0,814744,3.9424,,S
+188,1,1,"Johnson, Mr. William",male,21.8,0,0,264819,36.5069,,S
+189,0,3,"Brown, Mr. G. Edward",male,15.8,0,0,607752,3.0,,S
+190,1,2,"Harris, Mr. Alfred",male,42.1,0,0,872693,21.5183,,S
+191,1,3,"Clark, Mrs. A. Agnes",female,38.3,0,2,103776,4.2584,,C
+192,1,2,"Robinson, Mrs. Rose",female,3.9,0,3,LINE 523109,1.2243,,S
+193,1,1,"Allen, Miss. Gertrude",female,25.2,0,0,173525,23.7659,A83,S
+194,1,3,"Harris, Miss. Lillian",female,15.9,0,1,CA. 778096,1.5,,S
+195,1,1,"Thompson, Miss. A. Clara",female,46.1,0,1,254630,3.1787,A111,S
+196,1,1,"Garcia, Lady. Mabel",female,9.1,0,0,619931,44.126,,Q
+197,1,3,"Martinez, Mrs. A. Alice",female,50.5,0,0,522027,7.4408,,S
+198,0,3,"Rodriguez, Mr. Joseph",male,30.2,0,0,426692,3.0,,S
+199,1,1,"Martin, Mr. J. Harold",male,32.95,2,0,STON/O2. 919035,28.7705,B100,S
+200,1,2,"Allen, Mr. Alfred",male,20.5,0,3,829363,1.684,,S
+201,0,3,"Jackson, Mr. Frank",male,30.2,0,0,A/5 923863,8.198,,S
+202,0,3,"Brown, Mr. Albert",male,12.2,0,1,232916,3.841,,C
+203,0,3,"Hernandez, Mr. William",male,31.3,4,2,PC 147500,2.2013,,Q
+204,0,1,"Hall, Mr. George",male,12.8,0,0,CA. 134973,156.7327,B116,S
+205,1,1,"Lewis, Mr. Charles",male,0.5,0,0,285138,151.9839,B142,S
+206,0,1,"White, Mr. Robert",male,24.7,4,2,818694,4.5644,D32,S
+207,1,1,"Anderson, Mrs. Elizabeth",female,2.8,0,3,357397,18.9993,B38,S
+208,1,3,"Hernandez, Mrs. Emma",female,17.5,3,0,A/5 750821,0.75,,S
+209,1,1,"Jones, Mr. Walter",male,32.95,0,0,129219,48.7717,,S
+210,1,3,"Lee, Mr. James",male,17.8,0,0,850557,3.573,,S
+211,1,3,"Brown, Mr. Ernest",male,58.0,0,0,46540,3.93,,S
+212,1,3,"Martinez, Miss. Ethel",female,28.8,0,0,A/5 416584,14.7298,,S
+213,1,1,"Rodriguez, Miss. Florence",female,31.4,2,0,PC 861073,61.6635,,S
+214,0,3,"Thomas, Mr. George",male,5.1,0,0,A/5 835771,4.0484,,S
+215,0,3,"Martinez, Miss. J. Agnes",female,18.8,5,0,975068,2.7417,,S
+216,1,3,"Hernandez, Mr. William",male,33.0,0,0,262404,5.6587,,S
+217,0,1,"Thompson, Mr. John",male,15.7,0,0,STON/O2. 504619,24.5473,C83,C
+218,1,1,"Smith, Lady. M. Ethel",female,40.7,3,1,PC 106835,7.7441,,S
+219,1,3,"Davis, Mr. Arthur",male,13.2,0,0,A/5 101733,3.5154,,S
+220,1,2,"Jackson, Mr. Robert",male,26.0,2,0,785717,1.0331,,S
+221,0,2,"Thomas, Mr. E. Joseph",male,21.8,0,0,986414,3.0,F12,S
+222,0,3,"Young, Mr. James",male,30.2,1,0,A/5 909651,1.5,,S
+223,1,3,"Lewis, Miss. Rose",female,19.0,0,0,156758,12.4998,,S
+224,1,3,"Lee, Miss. Mary",female,24.2,0,0,S.C./PARIS 747927,8.1317,,S
+225,0,2,"King, Mr. Frank",male,26.7,0,0,885868,8.4018,D45,S
+226,0,3,"White, Mr. A. Walter",male,19.7,0,0,901573,6.2046,,C
+227,1,1,"Robinson, Mrs. Grace",female,34.8,0,0,LINE 489248,192.51575000000003,D29,C
+228,0,3,"Taylor, Mr. William",male,33.3,0,0,165686,5.4459,,S
+229,1,3,"Miller, Miss. Clara",female,26.8,1,2,641825,0.75,,S
+230,1,1,"Robinson, Mrs. Gertrude",female,22.0,0,1,LINE 803872,47.6651,C71,S
+231,1,1,"Miller, Mr. Ernest",male,32.95,1,0,113039,5.0222,C138,S
+232,1,2,"Lee, Miss. G. Emma",female,24.7,5,0,326286,2.9062,,S
+233,0,3,"Martin, Mr. Charles",male,25.7,0,0,317703,5.3628,,S
+234,0,3,"Young, Mr. Robert",male,31.5,0,0,787655,7.8039,,S
+235,0,3,"Hernandez, Mr. Arthur",male,53.8,0,0,LINE 839608,3.2328,,S
+236,1,3,"Taylor, Mr. Harold",male,11.2,0,0,927387,4.8802,,S
+237,1,3,"Brown, Miss. R. Mabel",female,26.25,0,0,A/5 167427,13.8158,,S
+238,1,3,"Allen, Mrs. Mabel",female,1.5,1,0,W./C. 992857,1.5,,S
+239,1,1,"King, Mrs. Gertrude",female,25.2,0,0,STON/O2. 106808,125.0695,A80,S
+240,1,1,"Hernandez, Miss. Mary",female,50.1,0,1,23438,70.9877,D129,S
+241,0,3,"Martin, Mr. M. Thomas",male,36.8,1,1,CA. 498201,1.5662,,C
+242,0,3,"Hernandez, Mr. James",male,32.4,0,0,PC 377068,12.3234,,C
+243,1,1,"Johnson, Mrs. Beatrice",female,20.2,0,0,STON/O2. 359556,77.3688,C79,S
+244,1,3,"Wilson, Miss. Beatrice",female,28.4,0,0,422761,7.1917,,S
+245,1,3,"Williams, Mr. Harold",male,26.5,1,0,990158,6.8742,,S
+246,0,3,"Young, Mr. T. Joseph",male,30.2,0,0,871176,4.2204,,S
+247,0,3,"Wilson, Mr. B. Walter",male,30.2,0,0,375394,18.2172,,S
+248,1,2,"King, Mr. George",male,32.8,0,0,STON/O2. 959171,48.5126,,S
+249,1,2,"Williams, Miss. Alice",female,17.3,0,2,A/5 869381,6.3327,,S
+250,0,2,"Robinson, Mr. Frederick",male,18.7,0,0,829277,4.1976,,C
+251,1,3,"Young, Mrs. Agnes",female,9.0,0,0,LINE 993996,3.0,,S
+252,0,3,"Walker, Miss. Mary",female,26.25,4,0,857714,0.9917,,S
+253,0,3,"Anderson, Mrs. Gertrude",female,35.6,0,0,335088,3.0,,S
+254,0,2,"Robinson, Mr. Edward",male,33.2,1,0,PC 276466,4.5948,,S
+255,0,1,"Thompson, Mr. Joseph",male,32.95,0,0,PC 705327,192.51575000000003,A106,S
+256,1,3,"Thomas, Mrs. G. Mabel",female,29.2,0,0,LINE 522982,14.1212,,Q
+257,1,3,"Johnson, Mrs. Gertrude",female,26.25,0,0,217851,3.0,,C
+258,1,1,"Brown, Mr. George",male,32.95,0,0,PC 783937,17.9075,A105,S
+259,1,1,"Jackson, Miss. Elizabeth",female,26.7,1,1,A/5 794774,29.3894,,C
+260,1,3,"Wilson, Mr. Alfred",male,22.6,2,0,PC 43052,10.1595,,S
+261,1,1,"Davis, Miss. Rose",female,59.0,1,0,PC 895978,52.1572,A49,S
+262,0,3,"Robinson, Mr. Joseph",male,30.2,0,0,CA. 125748,3.0,,S
+263,0,2,"King, Mr. James",male,20.7,1,0,997400,4.9666,,S
+264,1,1,"Allen, Mr. Arthur",male,36.1,0,0,CA. 324821,124.8513,B103,S
+265,0,3,"Thomas, Mr. Alfred",male,33.5,2,2,556200,1.6672,,S
+266,1,1,"Thomas, Dr. D. Frederick",male,10.3,0,0,PC 622228,36.2568,,S
+267,1,2,"King, Mr. James",male,30.95,0,0,967382,119.7366,,C
+268,1,1,"Garcia, Mr. M. Harold",male,28.7,0,0,423410,99.7998,,S
+269,1,1,"Thompson, Mrs. Mabel",female,25.2,0,0,780479,51.412,A109,C
+270,1,1,"Jackson, Mr. A. George",male,46.6,0,0,655306,90.4469,A113,S
+271,1,1,"Lewis, Miss. Grace",female,36.8,2,0,LINE 923322,7.0054,,C
+272,1,1,"Hall, Mrs. Beatrice",female,10.3,1,0,395995,73.2135,A87,S
+273,1,1,"Martinez, Col. Ernest",male,54.9,3,0,S.C./PARIS 223940,14.5885,,S
+274,1,3,"Young, Mr. Robert",male,39.2,0,0,PC 487184,11.7058,,S
+275,1,3,"Hall, Mrs. Anna",female,27.9,0,0,STON/O2. 981500,52.2423,,C
+276,1,2,"Brown, Mrs. Mary",female,50.3,0,0,871538,13.826,,S
+277,1,2,"Brown, Mr. William",male,30.95,0,1,400813,6.4254,,S
+278,0,3,"Garcia, Miss. N. Beatrice",female,26.25,0,0,993716,7.6309,,C
+279,1,3,"Jones, Mr. Henry",male,20.8,0,0,STON/O2. 331348,4.2313,,S
+280,0,3,"Thomas, Mr. Albert",male,38.1,0,0,A/5 611453,8.5486,,C
+281,1,1,"Jackson, Miss. Mabel",female,25.2,0,0,CA. 259756,5.8421,,S
+282,1,1,"Brown, Mr. Henry",male,30.2,0,0,992479,155.0841,,S
+283,1,1,"Harris, Mrs. Clara",female,16.9,0,0,PC 878471,192.51575000000003,A95,S
+284,0,2,"Anderson, Mr. George",male,31.8,0,0,717060,13.5745,,S
+285,0,3,"Robinson, Miss. Mary",female,27.0,2,2,W./C. 533092,0.6,,S
+286,1,2,"White, Mr. Charles",male,30.95,0,0,457535,6.8431,,S
+287,1,1,"Young, Mr. Henry",male,9.4,1,0,W./C. 285070,1.5,A16,S
+288,1,2,"Hernandez, Mr. Henry",male,37.9,0,0,942981,3.3342,,C
+289,0,3,"Wright, Mr. Edward",male,0.5,1,0,STON/O2. 490105,11.8049,,C
+290,1,1,"Walker, Miss. Gertrude",female,30.9,1,0,215798,20.1332,B44,S
+291,1,3,"Wright, Mr. Walter",male,23.3,1,0,302554,3.3503,,S
+292,1,1,"Lee, Mr. Ernest",male,48.3,0,0,855054,65.0481,C116,S
+293,0,3,"Lewis, Mr. Frederick",male,30.2,0,0,314173,3.0,,C
+294,0,1,"Miller, Mr. Alfred",male,39.2,0,0,739307,152.4169,D131,C
+295,1,3,"Jackson, Miss. Mabel",female,22.4,0,4,59556,1.9816,,S
+296,1,3,"Lewis, Mr. Robert",male,31.6,0,0,CA. 230770,10.3883,,S
+297,1,3,"Walker, Miss. Helen",female,26.25,0,0,PC 758773,7.4657,,C
+298,0,3,"Jones, Mr. Frederick",male,30.2,0,2,761167,4.0805,,C
+299,1,3,"Young, Mrs. Elizabeth",female,42.0,0,0,543452,5.368,,S
+300,0,3,"Young, Mr. Joseph",male,30.2,0,0,797308,14.9947,,C
+301,0,3,"Thomas, Mr. George",male,34.1,0,0,85292,8.2644,,S
+302,1,1,"Garcia, Lady. E. Rose",female,40.9,1,2,382401,0.9663,,S
+303,1,3,"Taylor, Miss. Elizabeth",female,37.2,1,0,590701,1.5,,C
+304,1,3,"Jackson, Miss. Emma",female,54.8,0,0,953990,4.7424,,S
+305,0,3,"Martinez, Mr. Edward",male,19.3,0,3,PC 399767,0.75,,S
+306,0,3,"Lee, Mr. Frederick",male,10.7,0,0,PC 121985,3.0,,C
+307,1,2,"Thomas, Mrs. Anna",female,28.55,0,3,A/5 968470,2.314,,C
+308,0,3,"Wilson, Mr. Frederick",male,39.2,0,1,931996,1.7295,,S
+309,1,2,"Garcia, Mrs. D. Ethel",female,35.0,0,2,CA. 560533,6.8455,,S
+310,1,1,"Lee, Mr. Robert",male,31.4,3,0,A/5 304876,5.8611,A102,C
+311,0,3,"Davis, Mr. Robert",male,14.3,0,0,S.C./PARIS 377935,3.1043,,S
+312,1,2,"Miller, Miss. Beatrice",female,38.7,1,0,STON/O2. 625445,4.572,D99,Q
+313,1,1,"Wilson, Miss. Alice",female,10.9,0,0,W./C. 333583,3.0249,C103,S
+314,1,2,"Brown, Mr. Albert",male,30.95,0,0,925498,20.4165,,S
+315,0,2,"Anderson, Mr. George",male,70.0,1,2,302678,6.6028,,S
+316,1,2,"Taylor, Mr. Harold",male,35.1,0,0,LINE 550925,70.5302,,C
+317,0,2,"Davis, Mr. F. James",male,38.2,1,0,613693,15.0823,E49,Q
+318,0,3,"Wright, Mr. W. Thomas",male,30.2,0,0,A/5 331573,3.7504,,S
+319,1,2,"Martin, Mr. Alfred",male,4.7,0,0,111754,29.5429,,S
+320,1,3,"Wilson, Miss. K. Lillian",female,19.6,0,0,178029,50.3577,,C
+321,1,3,"Martinez, Mrs. H. Edith",female,26.25,1,0,348987,1.5,,S
+322,0,3,"Miller, Mr. F. Edward",male,9.7,0,1,722489,15.8137,,S
+323,0,2,"Thompson, Mr. George",male,54.1,1,0,987293,4.3324,,C
+324,0,3,"Hernandez, Mr. Harold",male,33.8,1,0,512731,1.5,,C
+325,0,3,"Rodriguez, Mr. Thomas",male,35.3,1,0,128805,1.5,,C
+326,0,3,"Rodriguez, Mr. G. Henry",male,25.7,0,0,316215,3.0,,S
+327,0,3,"Hall, Mr. Edward",male,27.6,1,1,STON/O2. 142228,3.6961,,S
+328,1,3,"Johnson, Miss. Alice",female,41.5,2,1,111579,3.1152,,C
+329,0,3,"Hall, Mr. Albert",male,29.5,0,0,131785,11.6692,,S
+330,1,2,"Thompson, Mr. Albert",male,37.4,0,1,332035,5.0137,,S
+331,0,3,"Williams, Mr. Joseph",male,30.2,0,0,527525,8.175,,C
+332,1,1,"Miller, Mrs. Mabel",female,23.2,0,0,244020,97.6497,,S
+333,1,3,"Wilson, Mr. John",male,10.3,1,1,W./C. 265174,2.5396,,C
+334,1,3,"Lee, Mr. W. Harold",male,2.3,0,0,306275,5.9881,,S
+335,1,1,"Lee, Mrs. K. Agnes",female,24.3,0,0,A/5 791665,21.9888,B91,Q
+336,0,3,"Jackson, Mr. Joseph",male,30.8,0,0,CA. 124152,4.8199,,S
+337,0,1,"Johnson, Mr. James",male,12.0,0,0,556809,116.602,,S
+338,0,3,"Hernandez, Mrs. Agnes",female,27.5,0,0,S.C./PARIS 465170,7.8545,,Q
+339,1,1,"Davis, Mr. Henry",male,30.8,1,0,748155,8.8257,,S
+340,0,3,"Harris, Mr. Alfred",male,30.2,0,0,PC 202167,3.0,,S
+341,0,1,"Smith, Mr. Edward",male,17.2,0,0,LINE 514798,124.965,D141,S
+342,0,3,"Robinson, Mr. George",male,35.7,1,1,PC 386449,7.8795,,C
+343,0,3,"Martin, Miss. K. Clara",female,33.4,0,0,119213,3.5818,,C
+344,0,3,"White, Mr. Walter",male,13.8,0,2,641755,1.6728,,S
+345,0,3,"Jones, Mr. William",male,30.2,0,0,PC 143810,3.0,,S
+346,0,3,"Hall, Mr. Frederick",male,30.2,4,0,A/5 89572,0.6,,S
+347,0,3,"Anderson, Mr. Edward",male,40.9,1,0,199198,6.0041,,Q
+348,0,2,"Wright, Mr. N. Frank",male,28.7,0,1,STON/O2. 682026,40.0769,F62,Q
+349,1,3,"Hall, Mr. T. Edward",male,30.2,0,0,W./C. 210102,9.241,,Q
+350,1,1,"Robinson, Mrs. Emma",female,19.2,0,2,992401,21.4119,D120,S
+351,0,3,"Harris, Mr. Frank",male,36.5,0,0,PC 773872,14.9869,,S
+352,0,1,"Robinson, Mr. Edward",male,32.7,0,0,S.C./PARIS 19405,27.2947,D35,C
+353,0,3,"Jackson, Mr. D. Edward",male,38.8,2,0,PC 313039,2.6384,,C
+354,0,3,"Williams, Mr. George",male,31.8,1,0,421923,2.4607,,S
+355,1,3,"Harris, Mr. Arthur",male,41.5,0,0,STON/O2. 384285,4.8076,,S
+356,0,3,"Garcia, Mr. Arthur",male,31.3,1,0,CA. 833635,1.5,,S
+357,1,3,"Hernandez, Mr. K. Joseph",male,41.0,3,0,A/5 375685,1.4639,,S
+358,1,3,"Johnson, Mrs. Ethel",female,26.25,0,0,S.C./PARIS 371775,7.1979,,S
+359,1,3,"Jackson, Mrs. Beatrice",female,26.25,0,0,PC 989061,19.2032,,S
+360,0,3,"Davis, Mr. N. Robert",male,30.2,2,0,A/5 544109,10.1484,,S
+361,0,3,"King, Mr. James",male,51.6,0,0,PC 903646,3.0,,Q
+362,0,1,"Williams, Mr. N. Albert",male,33.6,1,0,A/5 713359,4.8066,,C
+363,1,1,"Thompson, Mr. A. Henry",male,6.0,0,0,W./C. 212735,141.7537,A75,Q
+364,1,1,"Garcia, Mr. Ernest",male,32.95,0,0,859853,66.1503,,S
+365,1,3,"Wright, Miss. W. Margaret",female,26.25,1,0,698715,7.0563,,S
+366,1,2,"Thompson, Mrs. Alice",female,24.1,0,1,PC 577078,1.5,,S
+367,1,3,"Anderson, Mrs. Gertrude",female,20.8,0,0,A/5 555324,3.0,,S
+368,0,3,"Smith, Mr. Harold",male,49.6,0,0,890686,8.1913,,S
+369,1,2,"Miller, Mrs. Ethel",female,28.55,0,1,165348,5.6918,,C
+370,0,3,"Lewis, Mr. N. William",male,18.8,0,0,S.C./PARIS 865923,6.0782,,C
+371,0,3,"Robinson, Mr. K. William",male,33.0,0,0,778267,22.6397,,C
+372,1,2,"Robinson, Mr. Charles",male,35.5,0,2,193451,9.1217,,S
+373,1,2,"Thomas, Miss. Edith",female,34.9,0,2,211998,3.2301,,S
+374,1,2,"Robinson, Mr. C. Henry",male,42.8,0,0,520049,45.1629,,S
+375,1,1,"Allen, Mrs. L. Edith",female,30.8,1,0,294276,23.661,D40,S
+376,1,1,"Wright, Mr. Robert",male,36.9,0,0,PC 655931,109.973,A149,S
+377,1,3,"White, Miss. Helen",female,24.4,0,3,PC 106414,3.3299,,S
+378,0,2,"Wright, Mr. Walter",male,30.9,0,2,377907,2.9608,,C
+379,0,2,"Johnson, Mr. John",male,31.5,0,0,902441,21.5451,D56,S
+380,1,3,"Smith, Miss. Mary",female,31.0,1,0,951224,12.4173,,Q
+381,0,3,"Miller, Mr. Robert",male,30.2,0,0,PC 816872,22.3591,,Q
+382,0,3,"Anderson, Mr. George",male,37.8,0,0,W./C. 523319,9.1379,,S
+383,1,3,"Wright, Mr. Charles",male,30.6,3,0,250594,0.75,,C
+384,0,3,"Taylor, Mr. L. Harold",male,18.7,1,0,W./C. 434709,1.5749,,S
+385,1,2,"Thomas, Mr. Walter",male,30.9,1,0,316204,15.4632,D34,C
+386,0,3,"Jackson, Mr. Charles",male,29.6,1,0,594699,3.7496,,C
+387,0,3,"Miller, Mr. Robert",male,30.2,1,0,LINE 512993,3.81,,C
+388,1,3,"Wright, Mrs. Clara",female,58.9,0,0,721662,3.0,,C
+389,0,1,"Anderson, Mr. Frederick",male,22.7,0,0,CA. 511746,23.701,,S
+390,0,3,"Williams, Mr. K. James",male,35.9,0,0,A/5 703475,11.164,,C
+391,0,3,"Martin, Mr. Charles",male,45.0,0,2,250045,1.0,,S
+392,1,1,"Davis, Mr. Frederick",male,31.4,0,0,PC 150167,13.1953,,S
+393,0,3,"Lewis, Mr. Joseph",male,62.7,0,0,602408,3.9705,,S
+394,0,3,"Smith, Mrs. Beatrice",female,22.7,0,0,861757,11.7021,,C
+395,1,1,"White, Miss. Rose",female,32.5,1,0,PC 288522,47.8826,C72,S
+396,1,3,"Hernandez, Mr. W. Frederick",male,18.8,1,0,PC 249593,3.9766,,S
+397,0,3,"Jackson, Mr. Frank",male,25.1,0,0,768326,6.3857,,C
+398,0,2,"Johnson, Mr. P. Harold",male,33.5,0,0,392315,41.1228,,S
+399,0,3,"Davis, Mr. J. Edward",male,41.8,0,0,PC 124982,18.6276,,S
+400,1,2,"Young, Mr. William",male,34.5,0,0,CA. 317411,10.7378,,S
+401,1,2,"Hall, Mrs. N. Grace",female,45.6,2,0,26979,14.4055,,S
+402,0,3,"Anderson, Mr. Frederick",male,28.7,1,0,A/5 556656,11.9496,,C
+403,1,3,"Thompson, Mr. William",male,25.3,2,0,226977,3.5992,,S
+404,0,1,"Smith, Mr. James",male,67.9,1,0,36949,21.0857,D114,S
+405,0,3,"Hernandez, Mr. George",male,35.5,3,0,PC 370944,1.9087,,C
+406,0,3,"Davis, Mr. C. John",male,19.9,0,0,962666,3.05,,S
+407,0,2,"Harris, Mr. Alfred",male,20.3,0,0,STON/O2. 929338,36.0348,,C
+408,1,3,"Wright, Mrs. Florence",female,14.8,0,0,PC 693022,6.3657,,S
+409,1,1,"Robinson, Mr. Arthur",male,43.1,0,4,A/5 794883,23.6625,A139,C
+410,1,3,"Allen, Mr. Thomas",male,30.2,0,4,A/5 966858,2.9379,,S
+411,0,3,"Garcia, Mr. Albert",male,30.2,0,3,CA. 873011,0.75,,S
+412,1,3,"Taylor, Miss. Mary",female,27.1,2,0,CA. 263257,6.6441,,S
+413,0,1,"Young, Mr. Edward",male,40.2,0,0,LINE 37119,15.5404,C46,S
+414,1,3,"Jackson, Miss. Anna",female,16.1,2,0,910174,1.0722,,S
+415,1,1,"Hall, Mrs. Mary",female,12.9,1,0,W./C. 120280,32.5301,,C
+416,1,2,"Robinson, Mr. H. Ernest",male,33.1,0,0,PC 96161,17.0962,D60,S
+417,1,1,"Martin, Lady. E. Elizabeth",female,36.4,0,0,666816,38.3406,,S
+418,0,3,"Brown, Mr. M. Joseph",male,34.7,0,0,659010,4.7483,,S
+419,1,1,"Martinez, Mrs. Anna",female,16.7,0,0,967557,110.5343,B130,S
+420,1,3,"White, Mr. L. Thomas",male,39.5,0,0,232045,7.4332,,S
+421,1,3,"Jones, Mrs. Lillian",female,26.25,2,0,806378,4.0347,,C
+422,1,1,"Wilson, Dr. Walter",male,32.95,0,0,STON/O2. 840230,167.3331,A127,C
+423,1,1,"Lee, Mr. Thomas",male,16.8,0,1,CA. 959037,24.2953,D32,S
+424,1,1,"Lee, Mr. Joseph",male,48.2,1,0,807391,26.0355,B129,S
+425,0,3,"Hernandez, Mrs. Emma",female,36.9,0,0,A/5 130601,4.8242,,S
+426,0,3,"Clark, Mr. James",male,38.5,0,0,508942,3.4813,,S
+427,0,1,"Taylor, Mr. Henry",male,47.5,0,0,A/5 47901,148.6348,C132,S
+428,0,3,"Jones, Miss. Edith",female,67.4,0,0,PC 720458,3.0,,S
+429,1,1,"Johnson, Miss. Agnes",female,4.1,0,0,STON/O2. 376850,100.8003,A73,C
+430,0,3,"Allen, Mr. William",male,30.2,0,0,CA. 119772,5.3334,,S
+431,1,3,"Williams, Mr. Joseph",male,30.2,0,0,352027,5.9626,,S
+432,0,3,"Thomas, Mr. Alfred",male,18.1,0,0,876949,27.0847,,S
+433,1,3,"Rodriguez, Miss. Rose",female,12.9,0,2,583694,1.4794,,S
+434,0,3,"Thompson, Mr. P. John",male,25.8,0,0,487778,5.1275,,S
+435,1,1,"Thompson, Mrs. N. Margaret",female,11.0,0,0,524061,21.6417,A26,S
+436,1,1,"Thompson, Dr. Henry",male,34.7,0,0,A/5 186410,45.4776,,C
+437,0,1,"Young, Mr. William",male,32.95,0,0,S.C./PARIS 959281,18.208,D106,S
+438,0,3,"Thompson, Mr. D. Frank",male,30.2,0,0,A/5 317290,8.4567,,S
+439,0,3,"Taylor, Mr. Albert",male,37.1,0,0,W./C. 102871,4.2353,,S
+440,0,3,"Thomas, Miss. T. Lillian",female,36.4,1,0,CA. 453046,2.9705,,S
+441,0,3,"Wright, Mr. John",male,24.8,2,0,833735,8.2595,,S
+442,1,1,"Lee, Mr. Edward",male,59.7,0,0,440801,192.51575000000003,D80,S
+443,1,3,"Davis, Miss. Gertrude",female,31.3,1,0,355943,1.5,,S
+444,1,1,"Hall, Mrs. Rose",female,1.9,0,2,CA. 611884,54.8032,,S
+445,1,2,"Garcia, Miss. Mabel",female,14.0,0,1,817280,1.5,,C
+446,1,3,"Rodriguez, Mr. H. Walter",male,5.6,1,2,910182,1.9942,,Q
+447,1,3,"Young, Mr. William",male,30.2,1,0,464340,15.4211,,S
+448,0,3,"King, Miss. H. Mary",female,26.3,1,0,W./C. 894558,4.2747,,S
+449,1,1,"Hernandez, Dr. N. Arthur",male,23.4,0,0,A/5 107249,192.51575000000003,,C
+450,0,3,"Walker, Mr. Charles",male,58.2,1,2,277487,3.2355,,Q
+451,1,1,"Rodriguez, Mrs. Alice",female,25.2,0,0,162338,50.7415,D100,C
+452,1,3,"Robinson, Mr. G. Joseph",male,30.2,0,0,780845,8.9334,,S
+453,0,3,"Lewis, Mr. Frederick",male,17.0,0,0,STON/O2. 843333,8.6489,,S
+454,1,1,"Brown, Mrs. D. Lillian",female,14.0,5,0,196005,17.8669,,S
+455,1,1,"Johnson, Mr. William",male,30.5,0,0,523445,44.1574,A97,C
+456,0,1,"Martin, Mr. George",male,32.4,1,0,A/5 504108,24.2181,D116,S
+457,1,3,"Jones, Mr. William",male,4.0,0,0,LINE 510489,40.6215,,S
+458,0,3,"Jackson, Mr. Joseph",male,27.5,1,1,STON/O2. 899994,1.0346,,S
+459,0,3,"Rodriguez, Mr. Walter",male,30.2,1,0,567468,1.8039,,S
+460,1,3,"Young, Mrs. S. Grace",female,25.0,1,1,W./C. 919108,1.8383,,S
+461,0,3,"King, Miss. Lillian",female,26.25,0,0,W./C. 629213,6.1837,,S
+462,1,1,"King, Mr. M. Frank",male,22.4,0,0,479537,19.8659,,S
+463,0,3,"Anderson, Mr. Edward",male,27.5,0,0,STON/O2. 468565,3.0,,C
+464,1,2,"Brown, Miss. Agnes",female,29.3,0,2,389126,1.0,,
+465,1,3,"Jackson, Mr. Harold",male,38.5,0,0,472680,3.0,,S
+466,0,3,"Garcia, Mr. George",male,45.1,0,0,559510,10.8908,,C
+467,0,3,"Jones, Mr. Walter",male,25.9,0,0,STON/O2. 560454,5.8348,,S
+468,1,3,"Martin, Miss. H. Clara",female,21.6,0,0,A/5 648075,3.0,,S
+469,0,1,"Davis, Mr. C. Joseph",male,36.1,0,0,93208,3.0,,S
+470,1,3,"Robinson, Miss. Edith",female,36.6,2,0,936605,1.2389,,S
+471,1,2,"Robinson, Rev. Joseph",male,30.95,0,2,997117,1.0,,S
+472,0,3,"Jones, Mr. Henry",male,41.1,4,0,456576,0.6,,S
+473,1,1,"Smith, Mr. Frederick",male,32.95,3,0,PC 399709,26.8198,,S
+474,0,1,"Clark, Col. Henry",male,48.1,0,0,W./C. 14903,97.7288,B77,S
+475,0,2,"Allen, Mr. A. Joseph",male,30.95,1,1,939220,1.7224,,S
+476,1,2,"Martin, Mr. Edward",male,17.9,0,1,PC 999712,1.8873,D97,S
+477,0,2,"Rodriguez, Mr. George",male,30.95,1,0,297393,10.5406,,S
+478,0,3,"Allen, Mr. James",male,30.2,0,2,562874,1.7811,,S
+479,1,3,"Martin, Mr. Edward",male,28.6,0,0,LINE 614839,5.475,,S
+480,1,2,"Harris, Mr. James",male,20.9,0,1,A/5 755714,5.3145,,S
+481,1,2,"Brown, Mrs. H. Gertrude",female,7.2,0,3,671000,5.901,,S
+482,0,1,"Miller, Dr. K. Frank",male,32.95,4,0,PC 995872,53.8094,,C
+483,0,3,"Davis, Mrs. Ethel",female,17.2,0,0,A/5 955796,7.3034,,Q
+484,1,2,"Garcia, Mrs. Florence",female,29.2,1,0,398545,34.009,,S
+485,0,1,"Clark, Mr. F. William",male,18.9,4,0,STON/O2. 314193,3.0574,,S
+486,1,2,"Wilson, Mrs. S. Edith",female,28.55,0,1,W./C. 588297,9.0753,,S
+487,1,3,"Thompson, Mrs. Lillian",female,31.3,0,0,A/5 51293,3.0,,S
+488,1,1,"Lewis, Mr. Frederick",male,32.1,1,0,582748,35.2835,D44,C
+489,0,3,"Harris, Mr. Edward",male,38.1,0,2,CA. 439569,4.5953,,S
+490,0,3,"Brown, Mr. Frank",male,60.6,0,0,W./C. 415576,3.0,,Q
+491,0,3,"Hall, Mr. C. Ernest",male,33.9,0,0,597132,3.0,,S
+492,1,3,"Clark, Mr. P. Albert",male,36.8,2,0,W./C. 692931,4.1415,,S
+493,1,3,"Young, Miss. Gertrude",female,12.9,0,0,CA. 449868,3.6011,,C
+494,1,2,"Thompson, Miss. M. Ethel",female,10.0,0,0,STON/O2. 343265,3.0,,S
+495,0,3,"Clark, Mr. Robert",male,52.2,0,0,15748,12.3323,,C
+496,0,3,"Smith, Miss. Margaret",female,15.1,0,0,CA. 59106,11.7554,,S
+497,0,2,"Taylor, Mr. F. Ernest",male,15.4,0,0,CA. 709355,5.6014,D45,C
+498,0,3,"Thompson, Miss. Mary",female,27.5,1,0,S.C./PARIS 23907,13.3398,,S
+499,1,2,"Miller, Mr. Frank",male,28.7,1,0,215472,3.1988,F20,S
+500,1,3,"Wright, Miss. T. Rose",female,15.4,0,0,CA. 905365,3.0,,C
+501,0,3,"Davis, Miss. E. Mabel",female,26.25,0,0,S.C./PARIS 521583,4.9789,,S
+502,0,3,"Young, Mr. D. Arthur",male,47.2,0,0,LINE 833541,3.0,,S
+503,1,3,"Harris, Mr. E. James",male,18.7,0,0,PC 817344,5.9099,,C
+504,1,3,"Miller, Miss. Elizabeth",female,8.5,0,0,228031,9.4556,,S
+505,0,3,"Williams, Mr. Charles",male,30.2,1,0,STON/O2. 935918,16.0194,,C
+506,0,3,"Walker, Mr. John",male,36.9,0,2,S.C./PARIS 157812,8.4015,,S
+507,0,2,"Walker, Miss. Mary",female,28.55,0,0,603985,16.8445,,S
+508,0,3,"Walker, Mr. Charles",male,30.2,0,0,876097,3.0,,S
+509,0,3,"Garcia, Mr. Henry",male,19.6,0,0,W./C. 565005,7.565,,S
+510,0,1,"Miller, Mr. Arthur",male,32.95,0,0,958336,94.3876,D112,Q
+511,0,1,"Lee, Mr. Frank",male,46.3,2,0,STON/O2. 71593,49.83,C131,S
+512,0,3,"Thomas, Mrs. P. Florence",female,13.5,1,1,CA. 227490,8.1719,,S
+513,0,1,"Martin, Dr. John",male,28.8,2,1,CA. 106249,10.7071,C25,S
+514,1,2,"Smith, Mr. Thomas",male,39.5,2,0,295950,1.0,E74,S
+515,1,2,"Young, Mr. John",male,0.5,0,0,885827,36.0124,,S
+516,1,1,"Clark, Mrs. Lillian",female,42.5,2,0,CA. 170830,4.885,A25,C
+517,1,2,"Taylor, Mr. Walter",male,13.4,0,0,458788,20.7838,,C
+518,0,3,"Lewis, Miss. Agnes",female,32.6,0,0,LINE 943748,3.0,,C
+519,1,1,"Garcia, Mrs. W. Mabel",female,25.2,0,0,S.C./PARIS 956182,21.3861,B67,S
+520,0,3,"Clark, Miss. Grace",female,43.2,0,2,600014,7.9954,,S
+521,1,3,"Martinez, Mrs. Anna",female,35.7,0,0,CA. 313761,8.2522,,S
+522,1,2,"Walker, Mrs. Agnes",female,28.55,0,0,LINE 701893,36.9929,,C
+523,0,1,"King, Mrs. Agnes",female,25.2,1,0,477236,16.8084,A47,S
+524,0,3,"King, Mr. Frederick",male,31.9,1,0,LINE 59709,3.2669,,S
+525,1,1,"Smith, Mrs. Helen",female,25.2,0,2,CA. 643858,20.7973,,S
+526,0,2,"Miller, Mr. Robert",male,36.7,0,0,STON/O2. 222267,35.2866,,C
+527,0,3,"Anderson, Mr. A. William",male,41.1,1,0,23526,3.0572,,C
+528,0,3,"Walker, Miss. Mary",female,26.25,0,0,558250,7.8769,,C
+529,1,3,"Davis, Mrs. Agnes",female,26.25,0,2,733590,2.5412,,S
+530,1,2,"Martinez, Miss. Edith",female,2.2,0,0,245275,17.971,D48,Q
+531,0,3,"Johnson, Mr. C. Frederick",male,23.6,0,0,42764,3.0,,S
+532,0,3,"Wright, Mr. Ernest",male,30.2,0,1,248896,2.1366,,S
+533,0,2,"Lewis, Mr. B. Ernest",male,14.7,1,1,A/5 963593,1.0,D91,S
+534,0,3,"Hall, Mr. Edward",male,38.8,1,0,PC 711399,1.5,,S
+535,1,1,"Walker, Mr. Frederick",male,42.7,1,1,233148,86.8795,,S
+536,1,1,"Harris, Mr. C. Robert",male,31.8,0,0,CA. 40150,6.7798,B38,S
+537,1,3,"Martin, Mr. Alfred",male,0.5,1,0,W./C. 651896,5.0781,,S
+538,1,1,"Jones, Mrs. Edith",female,10.1,0,1,LINE 978909,17.204,,S
+539,0,1,"Robinson, Mr. Frederick",male,56.4,0,0,PC 168106,19.146,,C
+540,1,3,"Harris, Miss. Alice",female,20.3,0,0,894376,15.0743,,S
+541,0,3,"Allen, Mr. Robert",male,2.2,0,2,CA. 732000,1.0,,S
+542,0,3,"Lewis, Mr. S. Albert",male,47.3,0,1,CA. 955378,9.477,,S
+543,0,3,"King, Mr. Robert",male,30.2,0,1,913425,2.1794,,C
+544,0,3,"Robinson, Mr. William",male,45.5,0,0,378381,3.0,,S
+545,1,1,"Lee, Mrs. S. Rose",female,31.9,0,4,259106,5.7748,C133,S
+546,0,2,"Williams, Mr. Walter",male,36.4,0,0,STON/O2. 820755,19.4697,,S
+547,1,2,"Allen, Mr. F. Henry",male,35.1,0,0,218848,8.0705,,S
+548,1,1,"Anderson, Mrs. C. Margaret",female,37.8,2,0,711822,4.804,B27,S
+549,1,3,"Lewis, Miss. D. Mabel",female,59.9,0,1,A/5 987656,1.8975,,S
+550,1,2,"Walker, Mr. James",male,30.95,0,2,A/5 370998,1.1096,,S
+551,0,3,"Jackson, Mr. Harold",male,7.9,0,0,STON/O2. 518726,18.9705,,S
+552,1,1,"Davis, Mr. Frank",male,36.3,1,0,STON/O2. 731398,26.5731,,S
+553,0,1,"Thomas, Mr. Joseph",male,46.0,0,0,350540,65.7636,C13,S
+554,0,3,"King, Mr. P. Walter",male,46.8,2,0,690804,9.4105,,S
+555,0,1,"Hall, Mr. Harold",male,24.0,0,0,741723,18.6229,,S
+556,1,1,"Martinez, Miss. Gertrude",female,44.3,0,0,STON/O2. 583523,13.8971,C57,S
+557,1,2,"Miller, Mr. S. Frederick",male,43.0,0,0,S.C./PARIS 785127,4.6879,,S
+558,0,3,"Martin, Mr. James",male,66.0,0,1,W./C. 305463,12.7554,,S
+559,0,3,"Robinson, Mr. Joseph",male,19.5,1,0,111978,7.5097,,S
+560,1,3,"Walker, Mrs. Grace",female,20.9,1,1,CA. 552356,10.693,,S
+561,1,1,"Johnson, Mr. Joseph",male,25.7,0,0,STON/O2. 538941,8.3437,A20,S
+562,1,2,"Wright, Miss. T. Margaret",female,21.1,3,0,CA. 863005,1.3873,F92,S
+563,1,3,"Lee, Mrs. B. Alice",female,15.5,0,0,2316,3.0,,S
+564,1,3,"White, Mr. Frederick",male,0.5,0,0,S.C./PARIS 992942,12.3359,,S
+565,0,3,"Thomas, Mr. James",male,23.9,0,0,145885,3.0,,S
+566,0,3,"King, Mr. Edward",male,35.2,0,0,48162,23.1029,,C
+567,0,3,"Wilson, Mr. T. Harold",male,30.2,1,0,CA. 481809,1.9933,,S
+568,1,1,"Davis, Mrs. Edith",female,55.1,0,0,CA. 950918,162.3813,C102,S
+569,0,2,"Wilson, Rev. Joseph",male,30.2,0,0,183923,8.0926,,C
+570,1,3,"Thompson, Mrs. Clara",female,26.25,0,0,A/5 57479,3.0,,S
+571,1,2,"Thompson, Mr. B. Joseph",male,33.7,0,0,241683,22.2059,,S
+572,0,3,"Wright, Mr. Robert",male,41.6,0,0,123849,3.6509,,S
+573,0,3,"Thompson, Mr. F. Albert",male,33.9,1,0,929682,1.5,,Q
+574,0,3,"Clark, Miss. Mary",female,26.25,0,0,STON/O2. 206617,3.3185,,Q
+575,0,3,"Jones, Mrs. Alice",female,28.8,0,0,564118,4.0411,,S
+576,0,3,"Smith, Mr. C. Harold",male,36.9,0,0,A/5 437500,52.3959,,C
+577,0,3,"Martinez, Mr. Frank",male,35.1,0,2,LINE 463715,3.3123,,S
+578,1,3,"Johnson, Miss. Edith",female,24.0,0,0,PC 756711,3.0,,S
+579,1,3,"Garcia, Mr. Ernest",male,35.7,1,0,STON/O2. 462260,1.6062,,S
+580,1,2,"Brown, Miss. Mabel",female,28.55,2,0,STON/O2. 719572,4.7469,,S
+581,0,3,"Anderson, Mr. Walter",male,26.2,0,0,35265,3.0,,S
+582,0,3,"Miller, Mr. K. Edward",male,35.9,2,0,567279,1.2892,,C
+583,1,1,"Garcia, Mr. Charles",male,47.6,0,1,994093,7.6154,D62,S
+584,0,2,"White, Mr. S. Joseph",male,46.0,0,0,271497,3.0,,S
+585,1,3,"White, Mr. John",male,30.2,1,0,384922,10.3704,,S
+586,0,3,"Thomas, Mr. Edward",male,0.5,1,0,579799,1.8093,,S
+587,1,1,"Wright, Miss. Grace",female,35.2,1,0,690814,29.7865,,S
+588,0,2,"Martin, Mr. Albert",male,30.95,0,0,340633,5.9167,,Q
+589,1,1,"Hernandez, Mr. John",male,50.6,0,0,STON/O2. 404545,192.3242,B56,S
+590,1,1,"Rodriguez, Dr. Frank",male,32.4,0,0,333558,51.2754,,S
+591,0,3,"Thompson, Mr. Thomas",male,44.0,0,3,346530,0.75,,S
+592,1,2,"Young, Mr. Arthur",male,30.95,0,0,497500,13.7673,,Q
+593,1,2,"Clark, Mr. A. Henry",male,8.3,0,4,298109,3.4186,,C
+594,0,3,"White, Mr. Alfred",male,33.7,0,0,S.C./PARIS 574630,3.0,,S
+595,1,1,"Thomas, Mr. Ernest",male,29.5,0,1,PC 555245,62.2051,C110,S
+596,1,2,"Harris, Mrs. Lillian",female,28.55,0,0,32009,13.0495,,S
+597,0,3,"Hernandez, Mr. John",male,30.2,0,0,CA. 43138,3.0,,C
+598,1,3,"Wilson, Miss. Alice",female,66.7,0,3,S.C./PARIS 261301,6.2925,,C
+599,0,3,"White, Mr. William",male,30.2,0,0,A/5 967092,13.0884,,C
+600,1,3,"Wright, Mr. J. John",male,44.7,0,2,93355,3.0781,,S
+601,1,3,"Wilson, Miss. Elizabeth",female,39.8,0,0,S.C./PARIS 596509,3.0,,S
+602,0,3,"Anderson, Mr. Arthur",male,50.7,0,0,W./C. 991467,30.344,,S
+603,0,3,"Williams, Miss. H. Florence",female,25.3,1,0,274614,2.4076,,S
+604,0,3,"Martin, Mr. Robert",male,1.2,0,0,769049,4.0385,,S
+605,0,3,"Thompson, Mr. James",male,27.4,0,2,154364,1.0,,S
+606,1,3,"Clark, Miss. Florence",female,26.25,0,1,LINE 697470,1.5376,,S
+607,0,3,"Walker, Mr. Frederick",male,16.4,3,0,504363,4.5502,,C
+608,0,1,"Robinson, Mr. Alfred",male,27.5,1,0,496340,71.7162,A36,C
+609,0,3,"King, Miss. Helen",female,26.25,0,0,93154,3.0,,C
+610,1,2,"Clark, Mrs. Florence",female,49.0,0,0,W./C. 63955,9.9163,,C
+611,0,3,"Lee, Mrs. T. Emma",female,38.5,0,0,840589,12.2103,,S
+612,0,3,"Smith, Mr. George",male,39.1,2,0,683840,2.1821,,S
+613,1,3,"Martinez, Mr. Walter",male,38.7,0,0,142092,3.0,,S
+614,0,3,"Jones, Miss. Florence",female,27.5,0,1,282276,4.7463,,S
+615,0,2,"Garcia, Mr. W. Harold",male,30.95,5,0,A/5 323825,2.1616,,S
+616,1,3,"Brown, Miss. N. Ethel",female,11.4,1,0,S.C./PARIS 641251,3.5185,,S
+617,1,3,"King, Mr. Alfred",male,0.5,0,0,43118,3.0,,C
+618,1,2,"Hall, Mr. Joseph",male,32.1,0,1,S.C./PARIS 585272,5.1324,,C
+619,1,1,"Thompson, Mrs. Clara",female,32.5,0,0,340018,109.1066,B70,Q
+620,0,1,"Walker, Mr. Alfred",male,46.9,0,0,LINE 865184,52.2179,,Q
+621,0,3,"Taylor, Mr. Frank",male,52.0,0,0,W./C. 544778,9.2497,,C
+622,0,3,"Lewis, Mr. Frank",male,30.2,2,1,STON/O2. 570290,1.0921,,S
+623,1,3,"Walker, Miss. Margaret",female,14.0,2,0,458325,5.2008,,C
+624,0,3,"Jones, Mrs. Ethel",female,23.1,0,0,LINE 597657,3.0,,C
+625,0,3,"Clark, Mr. Arthur",male,36.7,0,0,851118,11.7235,,C
+626,0,2,"Allen, Mr. L. Robert",male,30.95,0,0,A/5 792753,3.8332,,S
+627,1,3,"Clark, Miss. Lillian",female,48.7,0,0,944551,3.0,,S
+628,1,1,"Smith, Mr. Harold",male,45.7,1,0,CA. 643891,86.1956,D134,Q
+629,0,3,"Thompson, Mr. Walter",male,24.6,0,0,A/5 856995,5.1186,,S
+630,0,3,"Martinez, Mr. Edward",male,17.6,0,0,837594,5.7024,,S
+631,0,3,"Taylor, Mr. Joseph",male,41.0,0,0,S.C./PARIS 780944,10.1949,,S
+632,1,3,"White, Miss. Grace",female,12.6,0,0,CA. 648671,11.6127,,S
+633,1,1,"Jones, Mrs. Mary",female,24.7,0,0,443271,79.9405,A74,S
+634,1,2,"Miller, Mrs. Elizabeth",female,26.4,1,0,S.C./PARIS 446681,7.9215,,Q
+635,0,1,"Jones, Mr. Henry",male,52.3,1,0,935963,1.5,,C
+636,1,1,"Brown, Mr. William",male,25.0,0,0,CA. 404577,13.2176,A125,Q
+637,1,3,"Anderson, Mr. George",male,0.5,1,0,STON/O2. 681688,1.575,,S
+638,0,3,"Miller, Mr. W. Joseph",male,37.1,0,0,STON/O2. 851770,18.0595,,S
+639,0,3,"Davis, Mr. Ernest",male,20.2,1,3,S.C./PARIS 148800,5.0763,,S
+640,0,3,"Clark, Mr. Frank",male,30.6,0,0,PC 498760,6.4934,,S
+641,0,3,"Brown, Mr. George",male,28.8,0,0,W./C. 532654,4.601,,S
+642,0,3,"Davis, Mr. John",male,26.2,2,0,701988,10.708,,C
+643,1,1,"Davis, Miss. Alice",female,25.2,0,0,906015,56.3609,B59,Q
+644,0,1,"Walker, Mr. Thomas",male,8.5,0,0,STON/O2. 553037,98.675,,S
+645,0,3,"Thomas, Mr. William",male,22.8,0,0,A/5 773222,8.2227,,S
+646,0,3,"Wright, Mrs. H. Florence",female,37.6,0,1,CA. 777770,2.2698,,S
+647,1,1,"Williams, Mrs. M. Mary",female,19.4,0,0,856765,45.1176,,S
+648,1,3,"Thompson, Miss. Helen",female,5.5,0,0,A/5 616481,10.3373,,S
+649,1,3,"Young, Mr. W. Charles",male,30.2,1,0,299861,11.7492,,S
+650,1,1,"Jones, Lady. Emma",female,43.7,0,0,A/5 490387,45.589,B76,S
+651,1,2,"Brown, Mr. Walter",male,29.4,0,3,CA. 892192,2.6057,,S
+652,0,3,"Lee, Mr. William",male,2.5,0,0,461527,3.0,,C
+653,0,3,"Jones, Mr. George",male,39.9,1,0,749344,1.5,,S
+654,1,1,"Taylor, Mr. Thomas",male,6.8,0,1,A/5 838112,1.5,A134,S
+655,0,3,"King, Mr. Harold",male,34.3,0,0,159348,3.0,,S
+656,0,2,"Thompson, Mr. Thomas",male,17.6,0,0,921049,29.7749,,S
+657,1,3,"Rodriguez, Miss. Agnes",female,11.8,0,0,201922,13.0713,,S
+658,0,2,"Walker, Rev. John",male,23.8,1,1,STON/O2. 437697,9.9358,,C
+659,0,3,"Garcia, Mr. Thomas",male,27.4,0,0,CA. 312005,3.0,,C
+660,1,2,"Rodriguez, Mr. Robert",male,21.0,1,0,CA. 59501,10.8992,,S
+661,0,2,"Jackson, Mr. E. John",male,38.2,0,1,STON/O2. 458316,3.1365,,S
+662,0,3,"Hernandez, Mr. Henry",male,23.8,0,1,S.C./PARIS 894756,3.1691,,S
+663,1,1,"Miller, Mr. S. Walter",male,43.7,0,0,CA. 524425,172.4043,B111,S
+664,0,1,"Clark, Mr. K. Robert",male,33.9,0,0,191012,65.0095,D42,S
+665,1,2,"Hall, Mrs. Margaret",female,18.2,0,0,S.C./PARIS 213508,3.0,,C
+666,1,3,"Young, Miss. Ethel",female,15.9,0,0,A/5 598574,4.9018,,S
+667,1,3,"Martinez, Mr. Thomas",male,6.9,0,1,S.C./PARIS 967923,15.5267,,S
+668,0,3,"Davis, Mr. R. John",male,34.1,0,0,STON/O2. 874323,22.8324,,S
+669,1,2,"Wright, Mrs. B. Emma",female,28.55,0,0,W./C. 196313,31.0175,,S
+670,1,2,"White, Mrs. Gertrude",female,28.55,0,1,STON/O2. 114721,1.5,,Q
+671,0,1,"Jackson, Mr. Robert",male,22.5,0,0,LINE 112505,13.2526,D79,S
+672,0,3,"Taylor, Miss. H. Agnes",female,15.4,0,0,49927,3.0,,S
+673,1,3,"Wilson, Miss. Grace",female,50.1,0,0,CA. 607578,3.0,,S
+674,1,3,"Allen, Miss. Agnes",female,26.25,0,0,520526,3.0,,C
+675,1,3,"Wright, Mr. William",male,30.2,0,1,622992,9.1998,,S
+676,0,2,"King, Mr. Arthur",male,45.5,0,0,324735,23.8358,,S
+677,0,3,"Lewis, Mr. D. Frederick",male,49.0,0,0,W./C. 113373,15.5173,,S
+678,0,3,"Robinson, Mr. Frank",male,30.2,1,0,STON/O2. 662373,3.3367,,S
+679,0,1,"Hall, Mr. John",male,21.2,0,2,363147,1.0,C94,C
+680,0,2,"Wright, Mr. Henry",male,38.6,0,0,428084,12.3702,,S
+681,1,1,"Jones, Mr. Henry",male,32.95,0,2,W./C. 233368,1.7012,C129,S
+682,1,1,"Miller, Mr. William",male,3.9,1,1,953914,51.3429,A98,S
+683,1,1,"Garcia, Mrs. Emma",female,25.2,0,0,LINE 764810,3.0,,S
+684,0,3,"Williams, Mr. T. Alfred",male,51.7,1,1,15344,1.2565,,S
+685,0,3,"Anderson, Mr. Edward",male,23.9,0,0,CA. 192759,18.0915,,C
+686,1,2,"Jackson, Mrs. Alice",female,29.4,0,0,S.C./PARIS 360739,30.5432,,S
+687,1,2,"Hall, Mrs. Beatrice",female,43.9,0,0,390195,34.36,,S
+688,1,3,"White, Mrs. J. Gertrude",female,57.5,0,1,795870,4.9949,,S
+689,1,3,"Brown, Miss. Anna",female,26.25,2,1,469677,0.75,,C
+690,1,3,"Anderson, Miss. L. Helen",female,26.25,0,0,S.C./PARIS 446303,15.2252,,S
+691,1,2,"Garcia, Mr. William",male,55.5,2,4,A/5 366866,5.6324,,S
+692,1,3,"Anderson, Mr. Thomas",male,8.7,0,0,635397,19.9832,,S
+693,0,1,"Smith, Mr. Arthur",male,44.4,1,1,204516,43.1142,,S
+694,1,2,"Johnson, Mr. Henry",male,15.7,2,1,CA. 67867,5.3508,,Q
+695,1,3,"Smith, Mrs. P. Grace",female,26.25,0,0,699707,22.7793,,S
+696,0,3,"Jackson, Mr. Arthur",male,26.6,0,0,PC 329509,15.8548,,S
+697,1,3,"Thompson, Mr. Edward",male,16.6,1,0,A/5 100663,1.5,,S
+698,0,3,"Martinez, Mr. Henry",male,16.2,0,1,411118,1.7402,,S
+699,0,3,"Allen, Mr. Alfred",male,30.2,2,0,101334,1.4111,,S
+700,1,2,"Smith, Mr. Thomas",male,30.95,0,0,739142,39.8055,,S
+701,0,2,"Lee, Mr. William",male,28.2,0,0,STON/O2. 557832,16.444,,S
+702,1,2,"Wright, Miss. E. Mary",female,29.0,0,0,S.C./PARIS 16137,3.0,,C
+703,0,1,"Robinson, Mr. S. Arthur",male,38.0,1,0,LINE 808319,4.4323,B69,C
+704,1,3,"Martin, Mrs. Helen",female,14.4,3,0,3459,0.9327,,S
+705,0,2,"Wilson, Mrs. Agnes",female,38.4,0,2,721286,1.647,,Q
+706,1,3,"Thompson, Mr. K. John",male,41.5,1,0,A/5 842040,1.5,,Q
+707,1,3,"Clark, Mr. John",male,66.5,2,2,PC 500359,0.6311,,S
+708,0,3,"Davis, Miss. Elizabeth",female,22.7,0,0,203303,10.7974,,S
+709,0,2,"Hernandez, Mr. Alfred",male,30.95,0,4,STON/O2. 921131,4.9037,D34,S
+710,1,3,"Anderson, Mrs. M. Anna",female,38.8,1,0,CA. 621054,12.9695,,S
+711,0,3,"Young, Mr. K. Thomas",male,41.5,0,0,W./C. 336826,8.0057,,S
+712,0,3,"Jackson, Mrs. Agnes",female,20.5,0,0,A/5 631403,3.9741,,S
+713,1,3,"King, Mrs. Ethel",female,22.4,1,0,S.C./PARIS 943459,2.6623,,Q
+714,1,3,"Anderson, Mr. Henry",male,37.6,0,0,W./C. 801462,3.0,,S
+715,0,3,"Miller, Mr. Walter",male,30.2,1,1,LINE 204684,1.2973,,C
+716,1,1,"Johnson, Miss. Mabel",female,25.2,1,0,STON/O2. 404101,8.6982,,S
+717,0,3,"Clark, Mr. S. Robert",male,31.3,1,0,STON/O2. 601477,1.5,,S
+718,0,1,"Thomas, Mr. J. Arthur",male,43.9,0,0,PC 174968,37.8025,C122,C
+719,0,3,"Jackson, Mr. K. Arthur",male,21.5,0,0,952097,3.0,,S
+720,0,3,"Anderson, Mr. William",male,4.2,0,0,451184,3.0,,S
+721,1,3,"Clark, Miss. Emma",female,1.2,0,0,STON/O2. 206776,9.4356,,S
+722,1,2,"Clark, Mrs. Florence",female,10.4,0,0,A/5 698242,28.793,,S
+723,0,1,"Wilson, Mr. Ernest",male,11.6,0,4,403516,9.2564,,S
+724,1,3,"Smith, Miss. Alice",female,25.8,0,0,557307,3.0,,S
+725,1,1,"Lewis, Mr. J. Thomas",male,13.4,0,0,204607,36.4125,,S
+726,1,1,"Garcia, Rev. Edward",male,20.2,0,0,W./C. 372985,4.0134,C146,S
+727,0,2,"White, Mr. Edward",male,30.95,0,0,389825,21.6287,F63,S
+728,1,1,"Johnson, Mrs. Lillian",female,21.8,0,0,W./C. 598870,158.0849,,S
+729,0,3,"Lewis, Mr. C. Ernest",male,30.2,1,2,64809,2.0817,,S
+730,0,3,"King, Mr. Albert",male,39.3,0,0,883818,3.0,,S
+731,1,2,"Wilson, Mr. S. James",male,30.95,1,0,780730,25.7094,,S
+732,1,1,"Walker, Mrs. Elizabeth",female,21.5,1,1,A/5 95632,28.3455,A60,C
+733,0,1,"Martinez, Mr. S. Albert",male,23.9,0,0,LINE 752259,6.121,D11,S
+734,1,2,"Miller, Mr. William",male,34.6,0,1,PC 657294,2.1146,E18,S
+735,1,1,"Clark, Miss. Gertrude",female,36.2,0,0,371502,101.3771,,S
+736,0,3,"Lewis, Mr. J. Harold",male,17.3,0,0,931174,3.0,,Q
+737,0,1,"Miller, Mr. T. Edward",male,30.5,0,2,220387,18.2679,D73,S
+738,1,2,"Lee, Mr. James",male,1.6,0,1,987711,4.6106,,S
+739,0,2,"White, Mr. Henry",male,33.0,1,1,675532,2.2428,E34,S
+740,0,2,"Allen, Mr. K. Alfred",male,40.7,2,0,35926,1.0,,S
+741,0,1,"Clark, Miss. F. Ethel",female,24.1,1,1,CA. 206328,31.0283,,S
+742,0,1,"Harris, Dr. Harold",male,55.4,0,0,LINE 483211,75.9655,D21,S
+743,1,3,"Harris, Miss. Gertrude",female,26.25,0,0,287637,20.2462,,S
+744,0,1,"Johnson, Mrs. Gertrude",female,31.0,4,0,STON/O2. 616326,4.3197,,S
+745,1,3,"White, Mr. Thomas",male,29.5,0,0,PC 625198,3.0,,S
+746,0,3,"Martinez, Mr. Joseph",male,28.6,0,0,A/5 530347,22.8275,,C
+747,1,2,"Martin, Mrs. Beatrice",female,26.4,0,0,STON/O2. 752503,18.2836,,S
+748,1,2,"Smith, Mr. William",male,30.95,0,0,863399,3.0,,Q
+749,1,3,"Allen, Mrs. Helen",female,39.9,0,1,733894,22.0421,,C
+750,1,3,"Brown, Miss. Helen",female,26.25,0,2,636273,6.9597,,C
+751,0,2,"White, Mr. A. Henry",male,30.0,0,0,779280,8.4674,,C
+752,0,2,"Lewis, Mr. Joseph",male,30.95,0,2,966201,6.0237,D63,S
+753,0,2,"Walker, Mr. Alfred",male,30.95,0,0,63441,6.2934,,S
+754,0,3,"Jones, Mr. Thomas",male,40.7,0,0,619066,3.0,,S
+755,0,3,"Lee, Mr. F. Thomas",male,19.3,0,1,843229,2.6723,,S
+756,0,1,"Taylor, Rev. Edward",male,45.3,1,0,64949,13.5857,,S
+757,1,2,"Wright, Miss. Florence",female,58.9,0,0,540365,7.5153,,S
+758,1,3,"Rodriguez, Miss. Emma",female,26.3,0,0,829430,3.0,,S
+759,1,1,"Smith, Miss. Mabel",female,0.5,1,0,119190,192.51575000000003,,Q
+760,0,3,"Young, Mr. Charles",male,22.3,0,1,600650,4.9146,,S
+761,1,3,"King, Mr. Frank",male,47.2,1,0,145877,1.5,,
+762,1,1,"Thompson, Mr. N. George",male,32.95,1,0,386924,5.6336,,S
+763,1,1,"King, Mr. Robert",male,33.5,0,0,626583,105.2508,B124,S
+764,1,1,"Williams, Miss. B. Helen",female,42.1,0,0,W./C. 12106,192.51575000000003,A58,C
+765,0,3,"Robinson, Mr. Frank",male,36.8,0,0,LINE 57813,6.6883,,S
+766,1,1,"Jackson, Mr. Frank",male,47.0,5,2,862632,2.2201,D75,S
+767,1,1,"Rodriguez, Miss. Ethel",female,25.2,1,1,STON/O2. 592297,120.6573,,S
+768,1,1,"Williams, Mr. Thomas",male,51.3,2,1,573526,20.2046,C63,S
+769,0,1,"Thomas, Mr. Charles",male,35.0,1,0,S.C./PARIS 606624,11.7033,A86,S
+770,0,3,"Hall, Mr. Henry",male,42.7,0,1,776440,3.7949,,Q
+771,1,2,"Johnson, Mr. Joseph",male,25.7,1,0,LINE 118569,7.0984,,S
+772,1,3,"Williams, Mrs. Beatrice",female,19.6,0,0,127072,12.3853,,S
+773,1,3,"Martinez, Mr. Joseph",male,30.2,1,0,934003,4.7319,,S
+774,1,3,"Walker, Miss. Mabel",female,31.0,0,0,LINE 151040,27.3141,,S
+775,1,1,"Harris, Mrs. Gertrude",female,25.2,0,2,A/5 435502,43.6201,,Q
+776,1,3,"Jackson, Mrs. R. Emma",female,29.7,1,0,CA. 259915,2.218,,S
+777,0,3,"Garcia, Mr. George",male,21.8,1,2,W./C. 185176,6.3725,,S
+778,0,1,"Hernandez, Dr. William",male,32.95,0,0,S.C./PARIS 917685,25.83,A63,S
+779,1,3,"Wilson, Miss. Beatrice",female,48.1,0,0,S.C./PARIS 859684,5.2029,,S
+780,0,3,"Wright, Mr. William",male,37.8,0,0,639292,3.0,,S
+781,1,2,"Jones, Mr. Thomas",male,6.0,3,0,S.C./PARIS 635570,6.6546,,S
+782,1,3,"Walker, Miss. Gertrude",female,25.0,0,0,123373,8.7225,,C
+783,0,3,"Martin, Mr. L. Frederick",male,55.0,0,0,827517,13.53,,S
+784,1,3,"Thomas, Mrs. Anna",female,25.0,0,3,PC 284380,8.3402,,S
+785,1,3,"Lewis, Mrs. Anna",female,2.8,0,0,S.C./PARIS 82083,4.9838,,C
+786,0,2,"Williams, Miss. Beatrice",female,54.5,0,0,A/5 491539,28.3726,E68,S
+787,0,3,"Hall, Mr. S. James",male,39.6,0,0,755093,10.7955,,S
+788,1,2,"Rodriguez, Mrs. J. Beatrice",female,28.55,1,0,707860,22.3979,,S
+789,0,3,"Brown, Mr. C. Alfred",male,24.8,1,0,357609,14.583,,S
+790,1,3,"Williams, Mrs. Margaret",female,43.2,2,0,A/5 641696,7.1793,,C
+791,1,1,"Lee, Mrs. Clara",female,20.4,0,0,975707,52.7651,C110,S
+792,1,2,"Jackson, Miss. T. Emma",female,28.55,0,0,334658,4.4197,,S
+793,0,2,"Miller, Mr. P. Walter",male,37.6,1,0,STON/O2. 676012,1.5,,S
+794,1,1,"Martin, Mr. Harold",male,33.4,1,0,422045,12.927,D55,S
+795,1,1,"White, Mr. William",male,32.0,0,0,W./C. 672718,41.3409,,S
+796,1,2,"Miller, Mr. Robert",male,30.95,1,0,737809,27.4361,,C
+797,1,1,"Jackson, Mr. Thomas",male,44.6,1,0,PC 695577,18.2836,,S
+798,0,1,"Thomas, Mr. Harold",male,17.9,0,0,133122,3.0,C118,S
+799,0,3,"Garcia, Mr. James",male,30.2,1,2,STON/O2. 263808,1.0696,,Q
+800,0,3,"Lewis, Mrs. Florence",female,36.6,0,0,126764,4.7543,,S
+801,1,3,"Martin, Mrs. Gertrude",female,36.8,0,0,W./C. 350487,3.0,,S
+802,0,2,"Martinez, Mr. Thomas",male,36.7,0,0,S.C./PARIS 738576,15.8767,,S
+803,0,3,"White, Miss. Grace",female,26.25,0,0,W./C. 786764,5.2988,,S
+804,1,3,"Jackson, Mrs. Clara",female,23.5,1,0,PC 313266,1.5,,S
+805,1,1,"Robinson, Mr. E. Charles",male,41.0,0,1,234845,26.1585,D32,S
+806,1,1,"Lee, Mr. George",male,32.95,0,2,697406,39.2618,B102,S
+807,0,3,"Thompson, Mrs. Edith",female,21.2,1,0,8422,5.4114,,S
+808,1,1,"Jackson, Mrs. Elizabeth",female,23.6,1,0,CA. 94844,3.0319,D63,S
+809,1,3,"Lee, Mrs. Alice",female,56.3,1,0,997410,12.8532,,C
+810,1,3,"Martinez, Mrs. N. Emma",female,3.7,0,0,W./C. 599822,8.2255,,S
+811,1,1,"Williams, Miss. Mabel",female,25.2,1,0,STON/O2. 647933,26.5348,,C
+812,1,1,"Jackson, Rev. George",male,6.5,0,1,414024,10.2789,,S
+813,0,3,"Wilson, Mr. Robert",male,28.5,0,0,S.C./PARIS 731906,17.9076,,S
+814,1,3,"Smith, Mr. C. Harold",male,23.9,0,0,566832,12.2617,,S
+815,1,1,"Clark, Mrs. Mary",female,0.5,0,0,S.C./PARIS 989571,3.0,A143,S
+816,0,3,"Allen, Mr. Albert",male,35.4,1,0,215802,1.5,,S
+817,0,3,"Allen, Mr. John",male,24.7,0,0,479984,3.0,,S
+818,1,3,"Jackson, Miss. Clara",female,26.25,0,0,125755,7.8697,,S
+819,0,3,"Taylor, Mr. John",male,41.8,1,0,STON/O2. 954712,29.8404,,S
+820,1,2,"White, Mrs. Clara",female,28.55,1,1,STON/O2. 339554,17.1668,,S
+821,1,1,"Harris, Rev. Walter",male,32.95,0,1,CA. 128830,35.2705,,S
+822,0,3,"Rodriguez, Miss. B. Clara",female,26.25,2,0,877699,12.6077,,S
+823,1,2,"Jones, Miss. R. Florence",female,28.6,1,0,CA. 816376,5.771,,S
+824,0,3,"Smith, Mr. Henry",male,48.6,4,0,STON/O2. 147994,0.6725,,S
+825,0,3,"Martin, Miss. D. Margaret",female,51.6,3,0,927495,1.7157,,S
+826,1,1,"Garcia, Mr. Frederick",male,45.9,2,0,708084,7.4154,A57,S
+827,1,3,"White, Mr. Thomas",male,30.2,1,2,PC 119213,0.8859,,S
+828,1,1,"Taylor, Lady. Margaret",female,30.8,0,0,126388,59.9518,C80,S
+829,1,3,"Martinez, Miss. G. Clara",female,26.25,0,1,PC 863572,4.9962,,S
+830,1,2,"Smith, Mr. Alfred",male,4.7,0,0,STON/O2. 337434,35.5473,,C
+831,0,3,"Jones, Mr. John",male,36.6,1,0,STON/O2. 228316,2.8423,,S
+832,0,3,"Smith, Mrs. P. Grace",female,59.8,0,0,STON/O2. 622011,13.1574,,C
+833,1,2,"Garcia, Mr. E. Albert",male,39.0,1,0,CA. 30425,1.5,,S
+834,1,3,"Lewis, Mr. Frederick",male,50.6,0,0,911510,3.0,,S
+835,0,3,"Lewis, Mr. Alfred",male,32.6,0,0,A/5 402653,3.0,,S
+836,1,3,"Hernandez, Mr. Ernest",male,29.0,0,1,749027,4.5887,,S
+837,1,3,"White, Mrs. Alice",female,33.3,0,0,119596,3.0,,S
+838,1,3,"Lee, Mr. Walter",male,18.6,0,0,A/5 267697,44.4475,,C
+839,0,2,"Miller, Mr. Arthur",male,30.95,0,0,860026,16.1453,,S
+840,1,3,"Johnson, Mrs. Emma",female,45.7,1,0,PC 666427,9.6454,,S
+841,0,1,"Anderson, Mr. Alfred",male,49.2,0,0,PC 400886,6.5408,A145,S
+842,1,3,"Harris, Mrs. Lillian",female,14.1,0,0,CA. 253065,9.7482,,S
+843,0,3,"Thomas, Mr. Arthur",male,43.6,0,0,PC 487663,14.7893,,C
+844,0,2,"Harris, Miss. M. Mabel",female,28.55,0,0,131518,18.0742,,S
+845,1,1,"Miller, Mrs. Mabel",female,32.8,0,0,866011,60.6292,,S
+846,1,3,"Walker, Mrs. A. Clara",female,34.4,1,0,936104,6.4704,,Q
+847,0,2,"Hernandez, Mr. Robert",male,43.9,1,0,517118,30.811,,Q
+848,0,3,"Jones, Mr. Henry",male,31.2,0,0,142483,9.3641,,S
+849,1,1,"White, Lady. Gertrude",female,47.7,0,0,60993,151.9922,D90,S
+850,0,3,"Thomas, Mr. P. Alfred",male,30.2,0,0,797355,4.4721,,C
+851,1,1,"White, Mr. B. Henry",male,38.7,0,0,CA. 845595,45.0861,C12,S
+852,1,1,"Wright, Mr. J. John",male,18.3,1,2,48481,18.895,,S
+853,1,3,"Allen, Miss. Helen",female,58.2,0,1,CA. 708602,1.5,,S
+854,0,3,"Garcia, Miss. Rose",female,34.6,1,0,W./C. 675046,1.5,,Q
+855,1,1,"Garcia, Mr. Arthur",male,40.0,0,0,233494,192.51575000000003,,Q
+856,1,3,"Miller, Mrs. Elizabeth",female,5.5,0,0,PC 501349,23.0418,,S
+857,1,3,"Jackson, Mr. T. Alfred",male,18.5,0,1,395682,14.265,,S
+858,1,3,"Allen, Mr. Walter",male,47.3,0,0,815990,19.8715,,S
+859,0,2,"Brown, Mr. K. Frank",male,30.95,5,0,984025,5.4395,,S
+860,1,3,"Clark, Mr. Joseph",male,3.2,0,0,STON/O2. 765934,24.3971,,C
+861,0,3,"Walker, Mr. K. Ernest",male,44.5,1,0,W./C. 240733,5.188,,S
+862,1,3,"Martinez, Mrs. G. Agnes",female,20.4,1,0,892181,2.0184,,S
+863,1,3,"Davis, Mrs. Emma",female,47.8,0,1,PC 240998,10.4513,,S
+864,0,3,"Anderson, Mr. N. Charles",male,30.2,0,2,999122,3.6348,,S
+865,0,1,"Allen, Mr. George",male,32.9,0,0,51144,20.87,C96,C
+866,0,3,"Allen, Mr. J. Robert",male,46.5,0,0,910255,34.4596,,S
+867,0,3,"King, Mrs. Emma",female,26.25,1,0,S.C./PARIS 3262,7.0079,,C
+868,1,3,"Jones, Miss. Edith",female,14.1,0,0,W./C. 488666,3.2968,,S
+869,1,1,"Wilson, Miss. Rose",female,25.2,2,0,PC 836154,19.74,D146,S
+870,1,1,"Walker, Mr. Thomas",male,41.6,0,0,CA. 671763,82.2702,D32,S
+871,0,3,"Clark, Mr. Robert",male,11.4,0,1,639851,3.1195,,S
+872,0,1,"Hall, Mr. Joseph",male,6.6,1,3,S.C./PARIS 628139,28.5895,A99,S
+873,0,3,"Harris, Mr. A. Harold",male,41.5,0,0,LINE 10885,9.2057,,S
+874,0,2,"Rodriguez, Mr. George",male,21.6,1,0,PC 968352,4.9222,,S
+875,0,3,"Brown, Mr. William",male,30.2,0,0,PC 990940,11.0533,,C
+876,1,3,"Williams, Mrs. K. Grace",female,2.0,3,0,PC 552912,5.4999,,S
+877,1,2,"Taylor, Mr. J. John",male,20.5,1,0,PC 381258,1.5,,S
+878,1,2,"Walker, Mr. F. Ernest",male,29.9,1,0,43365,2.2003,,C
+879,0,3,"Allen, Mrs. J. Emma",female,26.25,0,0,PC 881284,12.5494,,S
+880,0,3,"Johnson, Mr. William",male,30.2,1,1,314901,5.5369,,C
+881,1,2,"King, Miss. W. Rose",female,51.2,0,0,527602,9.5892,,S
+882,0,3,"King, Mr. Walter",male,20.4,1,0,LINE 801268,1.5,,S
+883,1,3,"Harris, Miss. C. Mary",female,18.4,0,0,PC 617699,48.3195,,S
+884,0,3,"Brown, Mr. Frank",male,51.5,0,3,W./C. 945473,1.0764,,C
+885,1,1,"Clark, Mr. M. George",male,33.0,0,0,643946,13.4152,,S
+886,1,2,"Williams, Miss. Ethel",female,20.3,0,0,154372,21.6166,,S
+887,0,2,"Lee, Mr. W. Thomas",male,27.8,0,0,728980,19.7551,,Q
+888,0,1,"Smith, Mr. Henry",male,32.95,1,0,583295,5.9522,C41,S
+889,0,1,"Hall, Mr. Edward",male,32.95,0,4,S.C./PARIS 124038,15.4959,C38,C
+890,0,3,"Martin, Mr. F. Frederick",male,30.2,1,0,613793,1.5,,S
+891,1,2,"White, Mrs. R. Clara",female,27.4,0,2,LINE 583206,6.6092,,Q
